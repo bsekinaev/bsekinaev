@@ -62,9 +62,11 @@ B2B-платформа для управления репутацией и об�
 
 ### [CUDY Home Gateway](https://github.com/bsekinaev/cudy-home-gateway) — инфраструктурный проект для OpenWrt
 
-- Control plane домашнего шлюза: health/alerts, CLI, диагностика и Telegram read-only UI.
-- Безопасные изменения с preflight/verification и контролем ошибок; проект не управляет сетевым data plane напрямую.
-- Отдельный установочный baseline HGDEPLOY2 прошёл owner-проверки на реальном устройстве в октябре 2026. Текущая дорожная карта и новые изменения не объявляются полноценным production-релизом v1.0.
+Я сделал этот инструмент для диагностики домашнего интернета на CUDY TR3000 v1. Когда Wi-Fi подключён, а сайты не открываются, в Telegram и CLI можно посмотреть состояние провайдера, DNS и VPN, а затем сверить его с проверкой с компьютера.
+
+Опубликован [релиз-кандидат 1.0.0-rc.2](https://github.com/bsekinaev/cudy-home-gateway/releases/tag/v1.0.0-rc.2). Если у вас другой роутер на OpenWrt, начните с проверки пакета и совместимости. Буду рад узнать, на какой модели удалось запустить Gateway и на каком шаге понадобилась помощь.
+
+[Первый запуск](https://github.com/bsekinaev/cudy-home-gateway/blob/main/docs/START_HERE.md) · [Сообщить о совместимости](https://github.com/bsekinaev/cudy-home-gateway/issues/new/choose)
 
 ## Технологии
 
